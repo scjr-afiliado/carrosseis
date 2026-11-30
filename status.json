@@ -464,5 +464,15 @@
   "media_id": "18137083189669446",
   "permalink": "https://www.instagram.com/reel/DgQSej8hRoJ/",
   "obs": "publicado em 27/11/2026 15:09 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial). Status gravado pela própria Action (fechar_status.py)."
+ },
+ "C034": {
+  "status": "aguardando_voz",
+  "tipo": "reel",
+  "programa": "amazon",
+  "ia": true,
+  "rota": "plataforma",
+  "produto": "Logitech Mobi Fold",
+  "tema": "Reel de vídeo pronto criado pelo painel (sem o Claude)",
+  "link_vitrine": "https://link.amazon/B0gm4M37a"
  }
 }
