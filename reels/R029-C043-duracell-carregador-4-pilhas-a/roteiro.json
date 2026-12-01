@@ -59,23 +59,11 @@
   {
    "id": "06_0",
    "slide": 6,
-   "texto": "Se precisar de um, o carregador Duracell.",
-   "fala": "Se precisar de um, o carregador Duracell."
-  },
-  {
-   "id": "06_1",
-   "slide": 6,
-   "texto": "O kit vem com 4 pilhas AA e carrega pilhas AA e AAA.",
-   "fala": "O kit vem com quatro pilhas AA e carrega pilhas AA e AAA."
+   "texto": "Escolhe o carregador Duracell.",
+   "fala": "Escolhe o carregador Duracell."
   },
   {
    "id": "07_0",
-   "slide": 7,
-   "texto": "Salva e manda pra quem guarda pilha velha na gaveta.",
-   "fala": "Salva e manda pra quem guarda pilha velha na gaveta."
-  },
-  {
-   "id": "07_1",
    "slide": 7,
    "texto": "O link tá na bio.",
    "fala": "O link tá na bio."
