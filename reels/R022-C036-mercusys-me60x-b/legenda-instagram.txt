@@ -1,6 +1,6 @@
 #publi Mercusys ME60X: dá pra espalhar o Wi-Fi sem passar cabo pela casa toda?
 
-Antes de gastar com um roteador novo, vale testar o que já resolve parte do problema. Segundo a Mercusys, o repetidor ME60X é Wi-Fi 6 e tem uma porta Gigabit. Três hábitos: aperta o WPS do roteador e do repetidor pra configurar; olha a luz colorida do repetidor pra escolher o lugar dele; e, se tiver cabo, usa a porta Gigabit.
+Antes de gastar com um roteador novo, eu indico o que já resolve parte do problema. Segundo a Mercusys, o repetidor ME60X é Wi-Fi 6 e tem uma porta Gigabit. Três hábitos: aperta o WPS do roteador e do repetidor pra configurar; olha a luz colorida do repetidor pra escolher o lugar dele; e, se tiver cabo, usa a porta Gigabit.
 
 Manda pra quem mora com o Wi-Fi falhando e salva pra comparar depois.
 Link na bio. O preço de hoje está na página da Amazon.
