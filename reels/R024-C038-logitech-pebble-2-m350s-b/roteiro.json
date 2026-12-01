@@ -1,0 +1,90 @@
+{
+ "codigo": "C038",
+ "reel": "R024",
+ "titulo": "Clique barulhento atrapalha quem está perto? (Logitech Pebble Mouse 2 M350s) · braço B",
+ "pasta": "reels/R024-C038-logitech-pebble-2-m350s-b",
+ "carrossel_pasta": "operacao/carrossel/C038-2026-12-02-logitech-pebble-2-m350s-b",
+ "slides": [
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C038/01.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C038/02.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C038/03.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C038/04.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C038/05.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C038/06.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C038/07.jpg"
+ ],
+ "falas": [
+  {
+   "id": "01_0",
+   "slide": 1,
+   "texto": "Barulho de clique atrapalha quem tá do lado, né?",
+   "fala": "Barulho de clique atrapalha quem tá do lado, né?"
+  },
+  {
+   "id": "01_1",
+   "slide": 1,
+   "texto": "Esse mouse da Logitech promete cliques bem mais silenciosos.",
+   "fala": "Esse mouse da Logitech promete cliques bem mais silenciosos."
+  },
+  {
+   "id": "02_0",
+   "slide": 2,
+   "texto": "A Logitech diz que a tecnologia Silent Touch tira 90% do ruído do clique.",
+   "fala": "A Logitech diz que a tecnologia Silent Touch tira noventa por cento do ruído do clique."
+  },
+  {
+   "id": "03_0",
+   "slide": 3,
+   "texto": "E ele guarda até 3 aparelhos. O botão Easy-Switch troca entre eles.",
+   "fala": "E ele guarda até três aparelhos. O botão Easy-Switch troca entre eles."
+  },
+  {
+   "id": "04_0",
+   "slide": 4,
+   "texto": "Usa 1 pilha AA, e a Logitech fala em até 24 meses.",
+   "fala": "Usa uma pilha AA, e a Logitech fala em até vinte e quatro meses."
+  },
+  {
+   "id": "05_0",
+   "slide": 5,
+   "texto": "Antes de escolher um mouse silencioso, olha três coisas.",
+   "fala": "Antes de escolher um mouse silencioso, olha três coisas."
+  },
+  {
+   "id": "05_1",
+   "slide": 5,
+   "texto": "A conexão Bluetooth, quantos aparelhos você usa e o tipo de energia.",
+   "fala": "A conexão Bluetooth, quantos aparelhos você usa e o tipo de energia."
+  },
+  {
+   "id": "06_0",
+   "slide": 6,
+   "texto": "Se precisar de um, o Logitech Pebble 2 M350s.",
+   "fala": "Se precisar de um, o Logitech Pebble 2 M350s."
+  },
+  {
+   "id": "06_1",
+   "slide": 6,
+   "texto": "Silent Touch, Easy-Switch e pilha de até 24 meses.",
+   "fala": "Silent Touch, Easy-Switch e pilha de até vinte e quatro meses."
+  },
+  {
+   "id": "07_0",
+   "slide": 7,
+   "texto": "Salva e manda pra quem trabalha perto de alguém dormindo.",
+   "fala": "Salva e manda pra quem trabalha perto de alguém dormindo."
+  },
+  {
+   "id": "07_1",
+   "slide": 7,
+   "texto": "O link tá na bio.",
+   "fala": "O link tá na bio."
+  }
+ ],
+ "foto_produto": "Imagem da marca guardada por Sergio em 05-Produtos\\Peeble\\linktree-pebble2-m350s-grafite.jpg",
+ "teste_pares": {
+  "braco": "B",
+  "data_prevista": "2026-12-02",
+  "lista": "v2-2026-11-30"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "codigo": "C044",
+ "reel": "R030",
+ "titulo": "Pra onde vai a pilha que acabou? (Carregador Duracell com 4 pilhas AA) · braço B",
+ "pasta": "reels/R030-C044-duracell-carregador-4-pilhas-b",
+ "carrossel_pasta": "operacao/carrossel/C044-2026-12-05-duracell-carregador-4-pilhas-b",
+ "slides": [
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C044/01.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C044/02.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C044/03.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C044/04.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C044/05.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C044/06.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C044/07.jpg"
+ ],
+ "falas": [
+  {
+   "id": "01_0",
+   "slide": 1,
+   "texto": "Pra onde vai a pilha que acabou?",
+   "fala": "Pra onde vai a pilha que acabou?"
+  },
+  {
+   "id": "01_1",
+   "slide": 1,
+   "texto": "No lixo comum, não.",
+   "fala": "No lixo comum, não."
+  },
+  {
+   "id": "02_0",
+   "slide": 2,
+   "texto": "Pela resolução do Conama, quem vende pilha tem que receber a usada do mesmo tipo.",
+   "fala": "Pela resolução do Conama, quem vende pilha tem que receber a usada do mesmo tipo."
+  },
+  {
+   "id": "03_0",
+   "slide": 3,
+   "texto": "Guarda numa sacola e leva no coletor da loja.",
+   "fala": "Guarda numa sacola e leva no coletor da loja."
+  },
+  {
+   "id": "04_0",
+   "slide": 4,
+   "texto": "O carregador da Duracell já vem com 4 pilhas AA e carrega AA e AAA.",
+   "fala": "O carregador da Duracell já vem com quatro pilhas AA e carrega AA e AAA."
+  },
+  {
+   "id": "05_0",
+   "slide": 5,
+   "texto": "Antes de comprar recarregável, olha três coisas.",
+   "fala": "Antes de comprar recarregável, olha três coisas."
+  },
+  {
+   "id": "05_1",
+   "slide": 5,
+   "texto": "Se você troca pilha todo mês, o tipo da pilha e o descarte.",
+   "fala": "Se você troca pilha todo mês, o tipo da pilha e o descarte."
+  },
+  {
+   "id": "06_0",
+   "slide": 6,
+   "texto": "Se precisar de um, o carregador Duracell.",
+   "fala": "Se precisar de um, o carregador Duracell."
+  },
+  {
+   "id": "06_1",
+   "slide": 6,
+   "texto": "O kit vem com 4 pilhas AA e carrega pilhas AA e AAA.",
+   "fala": "O kit vem com quatro pilhas AA e carrega pilhas AA e AAA."
+  },
+  {
+   "id": "07_0",
+   "slide": 7,
+   "texto": "Salva e manda pra quem guarda pilha velha na gaveta.",
+   "fala": "Salva e manda pra quem guarda pilha velha na gaveta."
+  },
+  {
+   "id": "07_1",
+   "slide": 7,
+   "texto": "O link tá na bio.",
+   "fala": "O link tá na bio."
+  }
+ ],
+ "foto_produto": "Recorte do C011 (Loja Duracell)",
+ "teste_pares": {
+  "braco": "B",
+  "data_prevista": "2026-12-05",
+  "lista": "v2-2026-11-30"
+ }
+}

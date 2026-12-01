@@ -1,0 +1,90 @@
+{
+ "codigo": "C039",
+ "reel": "R025",
+ "titulo": "A bateria do fone acaba na hora de sair? (JBL Tune 730BT) · braço A",
+ "pasta": "reels/R025-C039-jbl-tune-730bt-a",
+ "carrossel_pasta": "operacao/carrossel/C039-2026-12-03-jbl-tune-730bt-a",
+ "slides": [
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C039/01.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C039/02.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C039/03.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C039/04.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C039/05.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C039/06.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C039/07.jpg"
+ ],
+ "falas": [
+  {
+   "id": "01_0",
+   "slide": 1,
+   "texto": "Fone sem bateria na hora de sair é um saco, né?",
+   "fala": "Fone sem bateria na hora de sair é um saco, né?"
+  },
+  {
+   "id": "01_1",
+   "slide": 1,
+   "texto": "Esse da JBL promete até 76 horas de música.",
+   "fala": "Esse da JBL promete até setenta e seis horas de música."
+  },
+  {
+   "id": "02_0",
+   "slide": 2,
+   "texto": "A JBL informa até 76 horas de música com Bluetooth ligado.",
+   "fala": "A JBL informa até setenta e seis horas de música com Bluetooth ligado."
+  },
+  {
+   "id": "03_0",
+   "slide": 3,
+   "texto": "E se acabar, 5 minutos de carga dão até 5 horas a mais.",
+   "fala": "E se acabar, cinco minutos de carga dão até cinco horas a mais."
+  },
+  {
+   "id": "04_0",
+   "slide": 4,
+   "texto": "É Bluetooth 6.0, dobra, pesa 218 gramas e tem 2 microfones.",
+   "fala": "É Bluetooth seis ponto zero, dobra, pesa duzentos e dezoito gramas e tem dois microfones."
+  },
+  {
+   "id": "05_0",
+   "slide": 5,
+   "texto": "Antes de escolher um fone, olha três coisas.",
+   "fala": "Antes de escolher um fone, olha três coisas."
+  },
+  {
+   "id": "05_1",
+   "slide": 5,
+   "texto": "A bateria, a carga rápida e o peso.",
+   "fala": "A bateria, a carga rápida e o peso."
+  },
+  {
+   "id": "06_0",
+   "slide": 6,
+   "texto": "Se precisar de um, o JBL Tune 730BT.",
+   "fala": "Se precisar de um, o JBL Tune 730BT."
+  },
+  {
+   "id": "06_1",
+   "slide": 6,
+   "texto": "Até 76 horas, carga rápida e dobrável.",
+   "fala": "Até setenta e seis horas, carga rápida e dobrável."
+  },
+  {
+   "id": "07_0",
+   "slide": 7,
+   "texto": "Salva e manda pra quem vive sem bateria.",
+   "fala": "Salva e manda pra quem vive sem bateria."
+  },
+  {
+   "id": "07_1",
+   "slide": 7,
+   "texto": "O link tá na bio.",
+   "fala": "O link tá na bio."
+  }
+ ],
+ "foto_produto": "Foto guardada por Sergio em 05-Produtos\\JBL Tune 730BT (usada no C032); origem oficial não conferida",
+ "teste_pares": {
+  "braco": "A",
+  "data_prevista": "2026-12-03",
+  "lista": "v2-2026-11-30"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "codigo": "C036",
+ "reel": "R022",
+ "titulo": "O Wi-Fi não chega naquele canto da casa? (Repetidor Mercusys ME60X) · braço B",
+ "pasta": "reels/R022-C036-mercusys-me60x-b",
+ "carrossel_pasta": "operacao/carrossel/C036-2026-12-01-mercusys-me60x-b",
+ "slides": [
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C036/01.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C036/02.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C036/03.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C036/04.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C036/05.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C036/06.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C036/07.jpg"
+ ],
+ "falas": [
+  {
+   "id": "01_0",
+   "slide": 1,
+   "texto": "Sabe aquele canto da casa onde o Wi-Fi não chega?",
+   "fala": "Sabe aquele canto da casa onde o Wi-Fi não chega?"
+  },
+  {
+   "id": "01_1",
+   "slide": 1,
+   "texto": "Antes de trocar de roteador, dá pra testar um repetidor.",
+   "fala": "Antes de trocar de roteador, dá pra testar um repetidor."
+  },
+  {
+   "id": "02_0",
+   "slide": 2,
+   "texto": "A Mercusys diz que o ME60X é Wi-Fi 6, com mais de 1000 megabits no 5 gigahertz.",
+   "fala": "A Mercusys diz que o ME60X é Wi-Fi 6, com mais de mil megabits no cinco gigahertz."
+  },
+  {
+   "id": "03_0",
+   "slide": 3,
+   "texto": "Pra configurar, aperta o WPS do roteador e o do repetidor.",
+   "fala": "Pra configurar, aperta o WPS do roteador e o do repetidor."
+  },
+  {
+   "id": "04_0",
+   "slide": 4,
+   "texto": "Tem uma luz colorida que ajuda a achar o melhor lugar pra ele.",
+   "fala": "Tem uma luz colorida que ajuda a achar o melhor lugar pra ele."
+  },
+  {
+   "id": "05_0",
+   "slide": 5,
+   "texto": "Antes de escolher, olha três coisas.",
+   "fala": "Antes de escolher, olha três coisas."
+  },
+  {
+   "id": "05_1",
+   "slide": 5,
+   "texto": "O lugar onde o sinal chega, a porta de cabo e se o roteador tem WPS.",
+   "fala": "O lugar onde o sinal chega, a porta de cabo e se o roteador tem WPS."
+  },
+  {
+   "id": "06_0",
+   "slide": 6,
+   "texto": "Se precisar de um, o Mercusys ME60X.",
+   "fala": "Se precisar de um, o Mercusys ME60X."
+  },
+  {
+   "id": "06_1",
+   "slide": 6,
+   "texto": "Wi-Fi 6, porta de cabo e uma luz que ajuda a posicionar.",
+   "fala": "Wi-Fi 6, porta de cabo e uma luz que ajuda a posicionar."
+  },
+  {
+   "id": "07_0",
+   "slide": 7,
+   "texto": "Salva e manda pra quem vive sem sinal no quarto.",
+   "fala": "Salva e manda pra quem vive sem sinal no quarto."
+  },
+  {
+   "id": "07_1",
+   "slide": 7,
+   "texto": "O link tá na bio.",
+   "fala": "O link tá na bio."
+  }
+ ],
+ "foto_produto": "Foto oficial do fabricante guardada por Sergio em 05-Produtos\\Repetidor Wi-Fi 6 Mercusys ME60X-AX1500\\me60x-oficial-34.jpg",
+ "teste_pares": {
+  "braco": "B",
+  "data_prevista": "2026-12-01",
+  "lista": "v2-2026-11-30"
+ }
+}

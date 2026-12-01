@@ -1,5 +1,75 @@
 [
  {
+  "codigo": "C044",
+  "reel": "R030",
+  "titulo": "Pra onde vai a pilha que acabou? (Carregador Duracell com 4 pilhas AA) · braço B",
+  "pasta": "reels/R030-C044-duracell-carregador-4-pilhas-b",
+  "data": "2026-12-05"
+ },
+ {
+  "codigo": "C043",
+  "reel": "R029",
+  "titulo": "Pra onde vai a pilha que acabou? (Carregador Duracell com 4 pilhas AA) · braço A",
+  "pasta": "reels/R029-C043-duracell-carregador-4-pilhas-a",
+  "data": "2026-12-05"
+ },
+ {
+  "codigo": "C042",
+  "reel": "R028",
+  "titulo": "Despertador com tela e Alexa pro criado-mudo? (Echo Spot) · braço B",
+  "pasta": "reels/R028-C042-echo-spot-b",
+  "data": "2026-12-04"
+ },
+ {
+  "codigo": "C041",
+  "reel": "R027",
+  "titulo": "Despertador com tela e Alexa pro criado-mudo? (Echo Spot) · braço A",
+  "pasta": "reels/R027-C041-echo-spot-a",
+  "data": "2026-12-04"
+ },
+ {
+  "codigo": "C040",
+  "reel": "R026",
+  "titulo": "A bateria do fone acaba na hora de sair? (JBL Tune 730BT) · braço B",
+  "pasta": "reels/R026-C040-jbl-tune-730bt-b",
+  "data": "2026-12-03"
+ },
+ {
+  "codigo": "C039",
+  "reel": "R025",
+  "titulo": "A bateria do fone acaba na hora de sair? (JBL Tune 730BT) · braço A",
+  "pasta": "reels/R025-C039-jbl-tune-730bt-a",
+  "data": "2026-12-03"
+ },
+ {
+  "codigo": "C038",
+  "reel": "R024",
+  "titulo": "Clique barulhento atrapalha quem está perto? (Logitech Pebble Mouse 2 M350s) · braço B",
+  "pasta": "reels/R024-C038-logitech-pebble-2-m350s-b",
+  "data": "2026-12-02"
+ },
+ {
+  "codigo": "C037",
+  "reel": "R023",
+  "titulo": "Clique barulhento atrapalha quem está perto? (Logitech Pebble Mouse 2 M350s) · braço A",
+  "pasta": "reels/R023-C037-logitech-pebble-2-m350s-a",
+  "data": "2026-12-02"
+ },
+ {
+  "codigo": "C036",
+  "reel": "R022",
+  "titulo": "O Wi-Fi não chega naquele canto da casa? (Repetidor Mercusys ME60X) · braço B",
+  "pasta": "reels/R022-C036-mercusys-me60x-b",
+  "data": "2026-12-01"
+ },
+ {
+  "codigo": "C035",
+  "reel": "R021",
+  "titulo": "O Wi-Fi não chega naquele canto da casa? (Repetidor Mercusys ME60X) · braço A",
+  "pasta": "reels/R021-C035-mercusys-me60x-a",
+  "data": "2026-12-01"
+ },
+ {
   "codigo": "C032",
   "reel": "R018",
   "titulo": "A bateria do fone acabou na hora de sair? (JBL Tune 730BT)",

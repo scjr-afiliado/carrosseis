@@ -1,0 +1,90 @@
+{
+ "codigo": "C041",
+ "reel": "R027",
+ "titulo": "Despertador com tela e Alexa pro criado-mudo? (Echo Spot) · braço A",
+ "pasta": "reels/R027-C041-echo-spot-a",
+ "carrossel_pasta": "operacao/carrossel/C041-2026-12-04-echo-spot-a",
+ "slides": [
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C041/01.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C041/02.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C041/03.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C041/04.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C041/05.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C041/06.jpg",
+  "https://raw.githubusercontent.com/scjr-afiliado/carrosseis/main/C041/07.jpg"
+ ],
+ "falas": [
+  {
+   "id": "01_0",
+   "slide": 1,
+   "texto": "Sabe aquele despertador que só toca e pronto?",
+   "fala": "Sabe aquele despertador que só toca e pronto?"
+  },
+  {
+   "id": "01_1",
+   "slide": 1,
+   "texto": "Esse é o Echo Spot, da Amazon: relógio com tela e Alexa em português.",
+   "fala": "Esse é o Echo Spot, da Amazon: relógio com tela e Alexa em português."
+  },
+  {
+   "id": "02_0",
+   "slide": 2,
+   "texto": "A tela de 2,83 polegadas mostra a hora e a previsão do tempo.",
+   "fala": "A tela de duas vírgula oitenta e três polegadas mostra a hora e a previsão do tempo."
+  },
+  {
+   "id": "03_0",
+   "slide": 3,
+   "texto": "Cria uma rotina de Alexa e acorda com a sua música.",
+   "fala": "Cria uma rotina de Alexa e acorda com a sua música."
+  },
+  {
+   "id": "04_0",
+   "slide": 4,
+   "texto": "Não tem câmera e tem botão pra desligar o microfone.",
+   "fala": "Não tem câmera e tem botão pra desligar o microfone."
+  },
+  {
+   "id": "05_0",
+   "slide": 5,
+   "texto": "Antes de trocar, olha três coisas.",
+   "fala": "Antes de trocar, olha três coisas."
+  },
+  {
+   "id": "05_1",
+   "slide": 5,
+   "texto": "Se o seu ainda funciona, se você precisa de vídeo, e o descarte do antigo.",
+   "fala": "Se o seu ainda funciona, se você precisa de vídeo, e o descarte do antigo."
+  },
+  {
+   "id": "06_0",
+   "slide": 6,
+   "texto": "Se precisar de um, o Echo Spot.",
+   "fala": "Se precisar de um, o Echo Spot."
+  },
+  {
+   "id": "06_1",
+   "slide": 6,
+   "texto": "Tela de 2,83 polegadas, Alexa em português e sem câmera.",
+   "fala": "Tela de duas vírgula oitenta e três polegadas, Alexa em português e sem câmera."
+  },
+  {
+   "id": "07_0",
+   "slide": 7,
+   "texto": "Salva e manda pra quem vive perdendo a hora.",
+   "fala": "Salva e manda pra quem vive perdendo a hora."
+  },
+  {
+   "id": "07_1",
+   "slide": 7,
+   "texto": "O link tá na bio.",
+   "fala": "O link tá na bio."
+  }
+ ],
+ "foto_produto": "Foto do Echo Spot guardada por Sergio em 05-Produtos\\Echo Spot\\echospot1.png (produto da Amazon)",
+ "teste_pares": {
+  "braco": "A",
+  "data_prevista": "2026-12-04",
+  "lista": "v2-2026-11-30"
+ }
+}
