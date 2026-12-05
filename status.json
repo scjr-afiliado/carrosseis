@@ -570,7 +570,7 @@
   "obs": "publicado em 03/12/2026 19:54 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py). Antes da publicação: Fila da semana 01 a 05/12/2026, dia 2026-12-04, braço A do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
  },
  "C042": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
@@ -579,7 +579,10 @@
   "produto_id": "P022",
   "link_vitrine": "https://link.amazon/B08G5nfHO",
   "tema": "Despertador com tela e consumo consciente: trocar só se o seu já não cumpre o papel",
-  "obs": "Fila da semana 01 a 05/12/2026, dia 2026-12-04, braço B do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
+  "publicado_em": "2026-12-05T19:13-03:00",
+  "media_id": "17914787964568544",
+  "permalink": "https://www.instagram.com/reel/DglU0FAziaz/",
+  "obs": "publicado em 05/12/2026 19:13 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py). Antes da publicação: Fila da semana 01 a 05/12/2026, dia 2026-12-04, braço B do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
  },
  "C043": {
   "status": "aguardando_voz",
