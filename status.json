@@ -543,7 +543,7 @@
   "obs": "Fila da semana 01 a 05/12/2026, dia 2026-12-03, braço A do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
  },
  "C040": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
@@ -552,7 +552,10 @@
   "produto_id": "P036",
   "link_vitrine": "https://link.amazon/B085xWyMB",
   "tema": "Autonomia de bateria e carga rápida em fone over-ear (consumo consciente)",
-  "obs": "Fila da semana 01 a 05/12/2026, dia 2026-12-03, braço B do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
+  "publicado_em": "2026-12-05T19:50-03:00",
+  "media_id": "17946615420386242",
+  "permalink": "https://www.instagram.com/reel/DglY_lEi_t2/",
+  "obs": "publicado em 05/12/2026 19:50 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py). Antes da publicação: Fila da semana 01 a 05/12/2026, dia 2026-12-03, braço B do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
  },
  "C041": {
   "status": "publicado",
