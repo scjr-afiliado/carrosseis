@@ -606,7 +606,7 @@
   "obs": "Fila da semana 01 a 05/12/2026, dia 2026-12-05, braço A do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
  },
  "C044": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
@@ -615,6 +615,9 @@
   "produto_id": "P008",
   "link_vitrine": "https://link.amazon/B036Lkkl4",
   "tema": "Descarte correto de pilhas (CONAMA 401/2008) e pilha recarregável (educação ambiental)",
-  "obs": "Fila da semana 01 a 05/12/2026, dia 2026-12-05, braço B do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
+  "publicado_em": "2026-12-09T11:07-03:00",
+  "media_id": "18088070852348425",
+  "permalink": "https://www.instagram.com/reel/DguwXcmzI-0/",
+  "obs": "publicado em 09/12/2026 11:07 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py). Antes da publicação: Fila da semana 01 a 05/12/2026, dia 2026-12-05, braço B do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
  }
 }
