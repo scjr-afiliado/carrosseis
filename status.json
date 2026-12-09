@@ -522,7 +522,7 @@
   "obs": "publicado em 07/12/2026 14:46 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py). Antes da publicação: Fila da semana 01 a 05/12/2026, dia 2026-12-02, braço A do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
  },
  "C038": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
@@ -531,7 +531,10 @@
   "produto_id": "P001",
   "link_vitrine": "https://link.amazon/B0dVvoRQD",
   "tema": "Clique silencioso e mouse para vários aparelhos (convivência, consumo consciente)",
-  "obs": "Fila da semana 01 a 05/12/2026, dia 2026-12-02, braço B do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
+  "publicado_em": "2026-12-09T10:49-03:00",
+  "media_id": "18353916589270266",
+  "permalink": "https://www.instagram.com/reel/DguuSKWBI-o/",
+  "obs": "publicado em 09/12/2026 10:49 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py). Antes da publicação: Fila da semana 01 a 05/12/2026, dia 2026-12-02, braço B do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
  },
  "C039": {
   "status": "aguardando_voz",
