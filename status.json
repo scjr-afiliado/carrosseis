@@ -649,5 +649,29 @@
   "link_vitrine": "https://link.amazon/B0bcvFPPA",
   "tema": "Leitura como hábito: um pouco todo dia, Kindle na cabeceira (Natal)",
   "obs": "Fila de Natal (Sergio, 11/12/2026). Sem braço A e B. Preparado por Claude em 11/12/2026; aguarda a voz de Sergio."
+ },
+ "C047": {
+  "status": "aguardando_voz",
+  "tipo": "reel",
+  "programa": "amazon",
+  "ia": true,
+  "rota": "plataforma",
+  "produto": "Echo Show 5 (3ª geração), tela com Alexa",
+  "produto_id": "P018",
+  "link_vitrine": "https://link.amazon/B00sOTmKk",
+  "tema": "Chamada de vídeo com a família que mora longe: configurar junto, primeira chamada no dia, tampa da câmera e microfone (Natal)",
+  "obs": "Fila de Natal (Sergio, 11/12/2026). Sem braço A e B. Preparado por Claude em 11/12/2026; aguarda a voz de Sergio."
+ },
+ "C048": {
+  "status": "aguardando_voz",
+  "tipo": "reel",
+  "programa": "amazon",
+  "ia": true,
+  "rota": "plataforma",
+  "produto": "Samsung Galaxy Fit3",
+  "produto_id": "P013",
+  "link_vitrine": "https://link.amazon/B0j1reUWO",
+  "tema": "Foto de família no Natal com todo mundo: tirar antes da ceia, celular firme, depois guardar o celular (Natal)",
+  "obs": "Fila de Natal (Sergio, 11/12/2026). Sem braço A e B. Preparado por Claude em 11/12/2026; aguarda a voz de Sergio."
  }
 }

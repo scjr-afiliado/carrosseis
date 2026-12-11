@@ -1,0 +1,74 @@
+{
+ "codigo": "C048",
+ "reel": "R034",
+ "titulo": "Presente pra quem tira a foto da família (Samsung Galaxy Fit3)",
+ "pasta": "reels/R034-C048-galaxy-fit3-natal",
+ "carrossel_pasta": "operacao/carrossel/C048-2026-12-11-galaxy-fit3-natal",
+ "slides": [],
+ "falas": [
+  {
+   "id": "00_9",
+   "texto": "Papai, cadê você na foto?",
+   "fala": "Papai, cadê você na foto?",
+   "max_s": 2.4
+  },
+  {
+   "id": "01_0",
+   "texto": "Sabe a foto da família no Natal? Sempre falta um.",
+   "fala": "Sabe a foto da família no Natal? Sempre falta um."
+  },
+  {
+   "id": "02_0",
+   "texto": "Quem tira a foto nunca aparece nela, né?",
+   "fala": "Quem tira a foto nunca aparece nela, né?"
+  },
+  {
+   "id": "03_0",
+   "texto": "Olha a Galaxy Fit3, a pulseira da Samsung.",
+   "fala": "Olha a Galaxy Fit3, a pulseira da Samsung."
+  },
+  {
+   "id": "04_0",
+   "texto": "Com celular Galaxy, ela vira o controle da câmera.",
+   "fala": "Com celular Galaxy, ela vira o controle da câmera."
+  },
+  {
+   "id": "05_0",
+   "texto": "Apoia o celular, entra na foto e dispara pela pulseira.",
+   "fala": "Apoia o celular, entra na foto e dispara pela pulseira."
+  },
+  {
+   "id": "05_9",
+   "texto": "Pela pulseira?",
+   "fala": "Pela pulseira?",
+   "max_s": 2.3
+  },
+  {
+   "id": "06_0",
+   "texto": "E a Samsung diz: bateria de até 13 dias.",
+   "fala": "E a Samsung diz: bateria de até treze dias."
+  },
+  {
+   "id": "07_0",
+   "texto": "Só um detalhe: ela precisa de celular Android, tá?",
+   "fala": "Só um detalhe: ela precisa de celular Android, tá?"
+  },
+  {
+   "id": "08_0",
+   "texto": "Quer sair na foto? Comenta QUERO que eu te mando o link.",
+   "fala": "Quer sair na foto? Comenta QUERO que eu te mando o link."
+  },
+  {
+   "id": "08_8",
+   "texto": "Tá aqui, olha.",
+   "fala": "Tá aqui, olha.",
+   "max_s": 2.45
+  },
+  {
+   "id": "08_9",
+   "texto": "E o link, papai?",
+   "fala": "E o link, papai?",
+   "max_s": 1.0
+  }
+ ]
+}

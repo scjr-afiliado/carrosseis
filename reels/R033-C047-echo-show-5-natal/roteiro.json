@@ -1,0 +1,67 @@
+{
+ "codigo": "C047",
+ "reel": "R033",
+ "titulo": "Presente pra família que mora longe (Echo Show 5, 3ª geração)",
+ "pasta": "reels/R033-C047-echo-show-5-natal",
+ "carrossel_pasta": "operacao/carrossel/C047-2026-12-11-echo-show-5-natal",
+ "slides": [],
+ "falas": [
+  {
+   "id": "01_0",
+   "texto": "Natal com a família longe? Olha só essa ideia.",
+   "fala": "Natal com a família longe? Olha só essa ideia."
+  },
+  {
+   "id": "02_0",
+   "texto": "É o Echo Show 5 (3ª geração), a Alexa com tela.",
+   "fala": "É o Echo Show 5, a Alexa com tela."
+  },
+  {
+   "id": "03_0",
+   "texto": "Aqui em casa eu faço chamada de vídeo no meu Echo Show.",
+   "fala": "Aqui em casa eu faço chamada de vídeo no meu Echo Show."
+  },
+  {
+   "id": "03_9",
+   "texto": "Dá pra ver quem liga?",
+   "fala": "Dá pra ver quem liga?",
+   "max_s": 2.3
+  },
+  {
+   "id": "04_0",
+   "texto": "A Amazon diz: tela de 5,5 polegadas, com câmera.",
+   "fala": "A Amazon diz: tela de cinco polegadas e meia, com câmera."
+  },
+  {
+   "id": "05_0",
+   "texto": "Só que nem todo mundo gosta de câmera ligada, né?",
+   "fala": "Só que nem todo mundo gosta de câmera ligada, né?"
+  },
+  {
+   "id": "06_0",
+   "texto": "Por isso ele tem uma tampinha que cobre a câmera.",
+   "fala": "Por isso ele tem uma tampinha que cobre a câmera."
+  },
+  {
+   "id": "07_0",
+   "texto": "E quem tá longe liga pelo app da Alexa.",
+   "fala": "E quem tá longe liga pelo app da Alexa."
+  },
+  {
+   "id": "08_0",
+   "texto": "Dica: configura junto e faz a primeira chamada ali mesmo.",
+   "fala": "Dica: configura junto e faz a primeira chamada ali mesmo."
+  },
+  {
+   "id": "09_0",
+   "texto": "Gostou? Comenta QUERO que eu te mando o link.",
+   "fala": "Gostou? Comenta QUERO que eu te mando o link."
+  },
+  {
+   "id": "09_9",
+   "texto": "Quem liga primeiro?",
+   "fala": "Quem liga primeiro?",
+   "max_s": 3.8
+  }
+ ]
+}

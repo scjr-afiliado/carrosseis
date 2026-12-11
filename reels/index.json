@@ -1,5 +1,19 @@
 [
  {
+  "codigo": "C048",
+  "reel": "R034",
+  "titulo": "Presente pra quem tira a foto da família (Samsung Galaxy Fit3)",
+  "pasta": "reels/R034-C048-galaxy-fit3-natal",
+  "data": "2026-12-11"
+ },
+ {
+  "codigo": "C047",
+  "reel": "R033",
+  "titulo": "Presente pra família que mora longe (Echo Show 5, 3ª geração)",
+  "pasta": "reels/R033-C047-echo-show-5-natal",
+  "data": "2026-12-11"
+ },
+ {
   "codigo": "C046",
   "reel": "R032",
   "titulo": "Presente pra quem quer ler mais (Kindle 16 GB, modelo mais recente)",
