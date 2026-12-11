@@ -1,0 +1,50 @@
+{
+ "codigo": "C046",
+ "reel": "R032",
+ "titulo": "Presente pra quem quer ler mais (Kindle 16 GB, modelo mais recente)",
+ "pasta": "reels/R032-C046-kindle-natal",
+ "carrossel_pasta": "operacao/carrossel/C046-2026-12-11-kindle-natal",
+ "slides": [],
+ "falas": [
+  {
+   "id": "01_0",
+   "texto": "Presente pra quem quer ler mais? Olha esse.",
+   "fala": "Presente pra quem quer ler mais? Olha esse."
+  },
+  {
+   "id": "02_0",
+   "texto": "É o Kindle novo, de 16 GB, feito pra ler.",
+   "fala": "É o Kindle novo, de dezesseis gigas, feito pra ler."
+  },
+  {
+   "id": "03_0",
+   "texto": "A Amazon diz: o Kindle mais de bolso que ela já fez.",
+   "fala": "A Amazon diz: o Kindle mais de bolso que ela já fez."
+  },
+  {
+   "id": "04_0",
+   "texto": "Tela de 6 polegadas e bateria de até 6 semanas.",
+   "fala": "Tela de seis polegadas e bateria de até seis semanas."
+  },
+  {
+   "id": "05_0",
+   "texto": "Sabe o livro que você começa e o celular atrapalha?",
+   "fala": "Sabe o livro que você começa e o celular atrapalha?"
+  },
+  {
+   "id": "06_0",
+   "texto": "Dica de professor: um pouco todo dia, no mesmo horário.",
+   "fala": "Dica de professor: um pouco todo dia, no mesmo horário."
+  },
+  {
+   "id": "07_0",
+   "texto": "E deixa o Kindle na cabeceira, no lugar do celular.",
+   "fala": "E deixa o Kindle na cabeceira, no lugar do celular."
+  },
+  {
+   "id": "08_0",
+   "texto": "Bora? Comenta QUERO que eu te mando o link.",
+   "fala": "Bora? Comenta QUERO que eu te mando o link."
+  }
+ ]
+}
