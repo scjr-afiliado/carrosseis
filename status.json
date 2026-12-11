@@ -495,7 +495,7 @@
   "obs": "publicado em 01/12/2026 17:36 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py). Antes da publicação: Fila da semana 01 a 05/12/2026, dia 2026-12-01, braço A do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
  },
  "C036": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
@@ -504,7 +504,10 @@
   "produto_id": "P005",
   "link_vitrine": "https://link.amazon/B0d40wGdx",
   "tema": "Wi-Fi fraco: testar um repetidor antes de trocar o roteador (consumo consciente)",
-  "obs": "Fila da semana 01 a 05/12/2026, dia 2026-12-01, braço B do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
+  "publicado_em": "2026-12-11T10:42-03:00",
+  "media_id": "17938647774144169",
+  "permalink": "https://www.instagram.com/reel/Dgz3EAVIts9/",
+  "obs": "publicado em 11/12/2026 10:42 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py). Antes da publicação: Fila da semana 01 a 05/12/2026, dia 2026-12-01, braço B do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
  },
  "C037": {
   "status": "publicado",
