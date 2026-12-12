@@ -666,7 +666,7 @@
   "obs": "Fila de Natal (Sergio, 11/12/2026). Sem braço A e B. Preparado por Claude em 11/12/2026; aguarda a voz de Sergio."
  },
  "C048": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
@@ -675,6 +675,9 @@
   "produto_id": "P013",
   "link_vitrine": "https://link.amazon/B0j1reUWO",
   "tema": "Foto de família no Natal com todo mundo: tirar antes da ceia, celular firme, depois guardar o celular (Natal)",
-  "obs": "Fila de Natal (Sergio, 11/12/2026). Sem braço A e B. Preparado por Claude em 11/12/2026; aguarda a voz de Sergio."
+  "publicado_em": "2026-12-12T10:42-03:00",
+  "media_id": "18157632409544436",
+  "permalink": "https://www.instagram.com/reel/Dg2b2AwBrau/",
+  "obs": "publicado em 12/12/2026 10:42 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py). Antes da publicação: Fila de Natal (Sergio, 11/12/2026). Sem braço A e B. Preparado por Claude em 11/12/2026; aguarda a voz de Sergio."
  }
 }
