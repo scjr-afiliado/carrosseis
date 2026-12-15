@@ -648,7 +648,7 @@
   }
  },
  "C046": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
@@ -657,13 +657,16 @@
   "produto_id": "P021",
   "link_vitrine": "https://link.amazon/B0bcvFPPA",
   "tema": "Leitura como hábito: um pouco todo dia, Kindle na cabeceira (Natal)",
-  "obs": "Fila de Natal (Sergio, 11/12/2026). Sem braço A e B. Preparado por Claude em 11/12/2026; aguarda a voz de Sergio.",
   "trilha": {
    "teste": "fixa",
    "arquivo": "bate-o-sino-caixinha.ogg",
    "versao": 1797353447,
    "canario_h": 24
-  }
+  },
+  "publicado_em": "2026-12-15T13:53-03:00",
+  "media_id": "18141301894655161",
+  "permalink": "https://www.instagram.com/reel/Dg-gIAwBeQr/",
+  "obs": "publicado em 15/12/2026 13:53 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py). Antes da publicação: Fila de Natal (Sergio, 11/12/2026). Sem braço A e B. Preparado por Claude em 11/12/2026; aguarda a voz de Sergio."
  },
  "C047": {
   "status": "publicado",
