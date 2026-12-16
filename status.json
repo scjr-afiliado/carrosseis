@@ -630,7 +630,7 @@
   "obs": "publicado em 09/12/2026 11:07 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py). Antes da publicação: Fila da semana 01 a 05/12/2026, dia 2026-12-05, braço B do teste de pares (lista v2). Preparado por Claude em 01/12/2026; aguarda a voz de Sergio."
  },
  "C045": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
@@ -639,13 +639,16 @@
   "produto_id": "P019",
   "link_vitrine": "https://link.amazon/B02P03i8s",
   "tema": "Presente de tecnologia que não fica na caixa: configurar junto, rotina e botão do microfone (Natal)",
-  "obs": "Fila de Natal (Sergio, 11/12/2026). Sem braço A e B. Preparado por Claude em 11/12/2026; aguarda a voz de Sergio.",
   "trilha": {
    "teste": "fixa",
    "arquivo": "bate-o-sino-caixinha.ogg",
    "versao": 1797352770,
    "canario_h": 24
-  }
+  },
+  "publicado_em": "2026-12-16T08:43-03:00",
+  "media_id": "18120237392026858",
+  "permalink": "https://www.instagram.com/reel/DhAhdUKzKSl/",
+  "obs": "publicado em 16/12/2026 08:43 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py). Antes da publicação: Fila de Natal (Sergio, 11/12/2026). Sem braço A e B. Preparado por Claude em 11/12/2026; aguarda a voz de Sergio."
  },
  "C046": {
   "status": "publicado",
