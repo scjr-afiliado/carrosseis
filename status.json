@@ -699,13 +699,17 @@
   "obs": "publicado em 12/12/2026 10:42 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py). Antes da publicação: Fila de Natal (Sergio, 11/12/2026). Sem braço A e B. Preparado por Claude em 11/12/2026; aguarda a voz de Sergio."
  },
  "C049": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "shopee",
   "ia": true,
   "rota": "plataforma",
   "produto": "Teclado Mecânico Gamer Compacto 60% 63 Teclas Switch Blue RGB Anti-Ghosting USB",
   "tema": "Reel de vídeo pronto criado pelo painel (sem o Claude)",
-  "link_vitrine": "https://s.shopee.com.br/AAJSMJu3mo"
+  "link_vitrine": "https://s.shopee.com.br/AAJSMJu3mo",
+  "publicado_em": "2026-12-15T23:38-03:00",
+  "media_id": "18097294766202029",
+  "permalink": "https://www.instagram.com/reel/Dg_jFz3TPKp/",
+  "obs": "publicado em 15/12/2026 23:38 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  }
 }
