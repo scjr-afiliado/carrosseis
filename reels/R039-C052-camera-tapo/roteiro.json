@@ -1,0 +1,56 @@
+{
+ "codigo": "C052",
+ "reel": "R039",
+ "titulo": "câmera Tapo",
+ "pasta": "reels/R039-C052-camera-tapo",
+ "carrossel_pasta": "operacao/carrossel/C052-2026-12-20-camera-tapo",
+ "slides": [],
+ "falas": [
+  {
+   "id": "00_9",
+   "texto": "Cadê a câmera?",
+   "fala": "Cadê a câmera?",
+   "max_s": 1.7
+  },
+  {
+   "id": "01_0",
+   "texto": "Vai viajar no fim de ano e deixar a casa sozinha?",
+   "fala": "Vai viajar no fim de ano e deixar a casa sozinha?"
+  },
+  {
+   "id": "02_0",
+   "texto": "Olha a câmera Tapo C200, da TP-Link.",
+   "fala": "Olha a câmera Tapo C200, da TP-Link."
+  },
+  {
+   "id": "03_0",
+   "texto": "A TP-Link diz: ela gira trezentos e sessenta graus.",
+   "fala": "A TP-Link diz: ela gira trezentos e sessenta graus."
+  },
+  {
+   "id": "04_0",
+   "texto": "Teve movimento? Ela avisa no seu celular.",
+   "fala": "Teve movimento? Ela avisa no seu celular."
+  },
+  {
+   "id": "05_0",
+   "texto": "E dá pra falar com quem tá em casa, até com o pet.",
+   "fala": "E dá pra falar com quem tá em casa, até com o pet."
+  },
+  {
+   "id": "06_0",
+   "texto": "Não quer gravar um canto da casa? Dá pra bloquear.",
+   "fala": "Não quer gravar um canto da casa? Dá pra bloquear."
+  },
+  {
+   "id": "07_0",
+   "texto": "E enxerga até nove metros com pouca luz, segundo a TP-Link.",
+   "fala": "E enxerga até nove metros com pouca luz, segundo a TP-Link."
+  },
+  {
+   "id": "08_0",
+   "texto": "Quer ver a casa pelo celular? Comenta QUERO que eu te mando o link.",
+   "fala": "Quer ver a casa pelo celular? Comenta QUERO que eu te mando o link."
+  }
+ ]
+}
