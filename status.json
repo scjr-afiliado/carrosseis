@@ -733,5 +733,18 @@
    "versao": 1797775370,
    "canario_h": 24
   }
+ },
+ "C053": {
+  "status": "aguardando_voz",
+  "tipo": "reel",
+  "programa": "amazon",
+  "ia": true,
+  "rota": "plataforma",
+  "produto": "JBL, Fone de Ouvido Bluetooth Over-Ear, Tune 730BT",
+  "tema": "Reel da ficha F007 da planilha (sem o Claude)",
+  "origem": "ficha:F007",
+  "impressao": "f9917446ad7b7a8a",
+  "produto_id": "P036",
+  "link_vitrine": "https://link.amazon/B085xWyMB"
  }
 }
