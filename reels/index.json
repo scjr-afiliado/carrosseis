@@ -243,5 +243,12 @@
   "titulo": "combo Dell",
   "pasta": "reels/R038-C054-combo-dell",
   "data": "2026-12-20"
+ },
+ {
+  "codigo": "C052",
+  "reel": "R039",
+  "titulo": "câmera Tapo",
+  "pasta": "reels/R039-C052-camera-tapo",
+  "data": "2026-12-20"
  }
 ]
