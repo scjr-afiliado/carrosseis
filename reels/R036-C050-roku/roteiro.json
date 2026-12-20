@@ -1,0 +1,62 @@
+{
+ "codigo": "C050",
+ "reel": "R036",
+ "titulo": "Roku",
+ "pasta": "reels/R036-C050-roku",
+ "carrossel_pasta": "operacao/carrossel/C050-2026-12-19-roku",
+ "slides": [],
+ "falas": [
+  {
+   "id": "00_9",
+   "texto": "Quero ver filme papai!",
+   "fala": "Quero ver filme papai!",
+   "max_s": 2.3
+  },
+  {
+   "id": "01_0",
+   "texto": "Tem uma TV aí que não é smart? Não precisa trocar.",
+   "fala": "Tem uma TV aí que não é smart? Não precisa trocar."
+  },
+  {
+   "id": "02_0",
+   "texto": "Olha o Roku Streaming Stick HD.",
+   "fala": "Olha o Roku Streaming Stick HD."
+  },
+  {
+   "id": "03_0",
+   "texto": "A Roku diz: ele liga direto na porta HDMI da TV.",
+   "fala": "A Roku diz: ele liga direto na porta HDMI da TV."
+  },
+  {
+   "id": "04_0",
+   "texto": "Conecta no Wi-Fi e os aplicativos aparecem na tela.",
+   "fala": "Conecta no Wi-Fi e os aplicativos aparecem na tela."
+  },
+  {
+   "id": "05_0",
+   "texto": "E o controle de voz liga a maioria das TVs e mexe no volume.",
+   "fala": "E o controle de voz liga a maioria das TVs e mexe no volume."
+  },
+  {
+   "id": "06_0",
+   "texto": "Só um detalhe: a TV precisa ter entrada HDMI, tá?",
+   "fala": "Só um detalhe: a TV precisa ter entrada HDMI, tá?"
+  },
+  {
+   "id": "07_0",
+   "texto": "A imagem vai até mil e oitenta p, segundo a Roku.",
+   "fala": "A imagem vai até mil e oitenta p, segundo a Roku."
+  },
+  {
+   "id": "08_0",
+   "texto": "Presente de Natal resolvido? Comenta QUERO que eu te mando o link.",
+   "fala": "Presente de Natal resolvido? Comenta QUERO que eu te mando o link."
+  },
+  {
+   "id": "99_9",
+   "texto": "Só mais um!",
+   "fala": "Só mais um!",
+   "max_s": 2.3
+  }
+ ]
+}
