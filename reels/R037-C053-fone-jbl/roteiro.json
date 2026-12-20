@@ -1,0 +1,56 @@
+{
+ "codigo": "C053",
+ "reel": "R037",
+ "titulo": "fone JBL",
+ "pasta": "reels/R037-C053-fone-jbl",
+ "carrossel_pasta": "operacao/carrossel/C053-2026-12-20-fone-jbl",
+ "slides": [],
+ "falas": [
+  {
+   "id": "00_9",
+   "texto": "Quem escolhe a musica?",
+   "fala": "Quem escolhe a musica?",
+   "max_s": 3.8
+  },
+  {
+   "id": "01_0",
+   "texto": "Vai pegar estrada no fim de ano? Olha esse presente.",
+   "fala": "Vai pegar estrada no fim de ano? Olha esse presente."
+  },
+  {
+   "id": "02_0",
+   "texto": "É o fone JBL Tune 730BT, sem fio.",
+   "fala": "É o fone JBL Tune 730BT, sem fio."
+  },
+  {
+   "id": "03_0",
+   "texto": "A JBL diz: até setenta e seis horas de bateria.",
+   "fala": "A JBL diz: até setenta e seis horas de bateria."
+  },
+  {
+   "id": "04_0",
+   "texto": "Esqueceu de carregar antes de sair? Acontece, né?",
+   "fala": "Esqueceu de carregar antes de sair? Acontece, né?"
+  },
+  {
+   "id": "05_0",
+   "texto": "Cinco minutinhos de carga dão mais cinco horas, segundo a JBL.",
+   "fala": "Cinco minutinhos de carga dão mais cinco horas, segundo a JBL."
+  },
+  {
+   "id": "06_0",
+   "texto": "E tem dois microfones pra atender ligação.",
+   "fala": "E tem dois microfones pra atender ligação."
+  },
+  {
+   "id": "07_0",
+   "texto": "Dica: baixa as músicas antes, pra não depender do sinal.",
+   "fala": "Dica: baixa as músicas antes, pra não depender do sinal."
+  },
+  {
+   "id": "08_0",
+   "texto": "Boa viagem! Comenta QUERO que eu te mando o link.",
+   "fala": "Boa viagem! Comenta QUERO que eu te mando o link."
+  }
+ ]
+}
