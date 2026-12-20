@@ -1,0 +1,50 @@
+{
+ "codigo": "C054",
+ "reel": "R038",
+ "titulo": "combo Dell",
+ "pasta": "reels/R038-C054-combo-dell",
+ "carrossel_pasta": "operacao/carrossel/C054-2026-12-20-combo-dell",
+ "slides": [],
+ "falas": [
+  {
+   "id": "01_0",
+   "texto": "Computador sem Bluetooth e quer largar o fio? Olha.",
+   "fala": "Computador sem Bluetooth e quer largar o fio? Olha."
+  },
+  {
+   "id": "02_0",
+   "texto": "É o teclado e mouse sem fio Dell KM3322W.",
+   "fala": "É o teclado e mouse sem fio Dell KM3322W."
+  },
+  {
+   "id": "03_0",
+   "texto": "A Dell diz: ele funciona por um receptor USB sem fio.",
+   "fala": "A Dell diz: ele funciona por um receptor USB sem fio."
+  },
+  {
+   "id": "04_0",
+   "texto": "Pra computador sem Bluetooth, ele resolve.",
+   "fala": "Pra computador sem Bluetooth, ele resolve."
+  },
+  {
+   "id": "05_0",
+   "texto": "Tem tecla de mudo e de volume, boa pra videochamada.",
+   "fala": "Tem tecla de mudo e de volume, boa pra videochamada."
+  },
+  {
+   "id": "06_0",
+   "texto": "Medo de trocar pilha toda hora?",
+   "fala": "Medo de trocar pilha toda hora?"
+  },
+  {
+   "id": "07_0",
+   "texto": "A Dell diz: as pilhas duram até trinta e seis meses.",
+   "fala": "A Dell diz: as pilhas duram até trinta e seis meses."
+  },
+  {
+   "id": "08_0",
+   "texto": "Comenta QUERO que eu te mando o link.",
+   "fala": "Comenta QUERO que eu te mando o link."
+  }
+ ]
+}
