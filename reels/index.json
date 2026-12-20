@@ -229,5 +229,12 @@
   "titulo": "Roku",
   "pasta": "reels/R036-C050-roku",
   "data": "2026-12-19"
+ },
+ {
+  "codigo": "C053",
+  "reel": "R037",
+  "titulo": "fone JBL",
+  "pasta": "reels/R037-C053-fone-jbl",
+  "data": "2026-12-20"
  }
 ]
