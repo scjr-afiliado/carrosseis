@@ -763,5 +763,18 @@
   "impressao": "d1510624b978ca6d",
   "produto_id": "P011",
   "link_vitrine": "https://link.amazon/B0fIRosw3"
+ },
+ "C052": {
+  "status": "aguardando_voz",
+  "tipo": "reel",
+  "programa": "amazon",
+  "ia": true,
+  "rota": "plataforma",
+  "produto": "TP-Link Tapo C200 câmera interna Wi-Fi 360°",
+  "tema": "Reel da ficha F006 da planilha (sem o Claude)",
+  "origem": "ficha:F006",
+  "impressao": "fc244823b37a7609",
+  "produto_id": "P020",
+  "link_vitrine": "https://link.amazon/B0imR9K1G"
  }
 }
