@@ -765,7 +765,7 @@
   "link_vitrine": "https://link.amazon/B0fIRosw3"
  },
  "C052": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
@@ -781,6 +781,10 @@
    "arquivo": "bate-o-sino-caixinha.ogg",
    "versao": 1797862127,
    "canario_h": 24
-  }
+  },
+  "publicado_em": "2026-12-21T16:37-03:00",
+  "media_id": "18078289859785379",
+  "permalink": "https://www.instagram.com/reel/DhOPnPWimiK/",
+  "obs": "publicado em 21/12/2026 16:37 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  }
 }
