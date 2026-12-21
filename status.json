@@ -775,6 +775,12 @@
   "origem": "ficha:F006",
   "impressao": "fc244823b37a7609",
   "produto_id": "P020",
-  "link_vitrine": "https://link.amazon/B0imR9K1G"
+  "link_vitrine": "https://link.amazon/B0imR9K1G",
+  "trilha": {
+   "teste": "fixa",
+   "arquivo": "bate-o-sino-caixinha.ogg",
+   "versao": 1797862127,
+   "canario_h": 24
+  }
  }
 }
