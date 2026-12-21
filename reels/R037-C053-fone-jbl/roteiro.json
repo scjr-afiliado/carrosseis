@@ -52,5 +52,15 @@
    "texto": "Boa viagem! Comenta QUERO que eu te mando o link.",
    "fala": "Boa viagem! Comenta QUERO que eu te mando o link."
   }
+ ],
+ "decidir": [
+  {
+   "texto": "Este produto já tem o Reel C032 (publicado), o Reel C039 (publicado), o Reel C040 (publicado). Se não quiser dois Reels do mesmo produto, não grave a voz deste.",
+   "cena": null
+  },
+  {
+   "texto": "abertura 'dois_entram_apontam' repete um dos dois Reels anteriores (pai_orgulhoso_sentado, dois_entram_apontam)",
+   "cena": null
+  }
  ]
 }
