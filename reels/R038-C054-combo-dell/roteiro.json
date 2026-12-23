@@ -1,7 +1,7 @@
 {
  "codigo": "C054",
  "reel": "R038",
- "titulo": "combo Dell",
+ "titulo": "Combo teclado e mouse sem fio Dell KM3322W",
  "pasta": "reels/R038-C054-combo-dell",
  "carrossel_pasta": "operacao/carrossel/C054-2026-12-20-combo-dell",
  "slides": [],
@@ -46,5 +46,9 @@
    "texto": "Comenta QUERO que eu te mando o link.",
    "fala": "Comenta QUERO que eu te mando o link."
   }
- ]
+ ],
+ "ficha": "E008",
+ "ficha_rev": 5,
+ "legenda_sha": "0ef45c416ffb6e33",
+ "corrigido_em": "2026-12-23T19:32:41Z"
 }
