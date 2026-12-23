@@ -739,7 +739,7 @@
   "obs": "publicado em 20/12/2026 15:45 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  },
  "C053": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
@@ -755,7 +755,11 @@
    "arquivo": "bate-o-sino-caixinha.ogg",
    "versao": 1798046749,
    "canario_h": 24
-  }
+  },
+  "publicado_em": "2026-12-23T14:31-03:00",
+  "media_id": "18058288682814583",
+  "permalink": "https://www.instagram.com/reel/DhTK0zYBg8z/",
+  "obs": "publicado em 23/12/2026 14:31 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  },
  "C054": {
   "status": "aguardando_voz",
