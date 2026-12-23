@@ -768,9 +768,9 @@
   "ia": true,
   "rota": "plataforma",
   "produto": "Combo teclado e mouse sem fio Dell KM3322W",
-  "tema": "Reel da ficha F009 da planilha (sem o Claude)",
-  "origem": "ficha:F009",
-  "impressao": "d1510624b978ca6d",
+  "tema": "Reel da ficha E008 da planilha (sem o Claude)",
+  "origem": "ficha:E008",
+  "impressao": "f562bfdb559cdd4d",
   "produto_id": "P011",
   "link_vitrine": "https://link.amazon/B0fIRosw3",
   "trilha": {
@@ -778,7 +778,9 @@
    "arquivo": "bate-o-sino-caixinha.ogg",
    "versao": 1798035832,
    "canario_h": 24
-  }
+  },
+  "ficha_rev": 5,
+  "corrigido_de": "ficha:F009"
  },
  "C052": {
   "status": "publicado",
