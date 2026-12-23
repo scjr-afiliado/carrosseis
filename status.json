@@ -762,7 +762,7 @@
   "obs": "publicado em 23/12/2026 14:31 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  },
  "C054": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
@@ -780,7 +780,11 @@
    "canario_h": 24
   },
   "ficha_rev": 8,
-  "corrigido_de": "ficha:F009"
+  "corrigido_de": "ficha:F009",
+  "publicado_em": "2026-12-23T20:36-03:00",
+  "media_id": "17903177565654746",
+  "permalink": "https://www.instagram.com/reel/DhT0lWji5av/",
+  "obs": "publicado em 23/12/2026 20:36 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  },
  "C052": {
   "status": "publicado",
