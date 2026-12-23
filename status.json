@@ -749,7 +749,13 @@
   "origem": "ficha:F007",
   "impressao": "faae5a50fee8e813",
   "produto_id": "P036",
-  "link_vitrine": "https://link.amazon/B085xWyMB"
+  "link_vitrine": "https://link.amazon/B085xWyMB",
+  "trilha": {
+   "teste": "fixa",
+   "arquivo": "bate-o-sino-caixinha.ogg",
+   "versao": 1798046749,
+   "canario_h": 24
+  }
  },
  "C054": {
   "status": "aguardando_voz",
