@@ -810,13 +810,17 @@
   "obs": "publicado em 21/12/2026 16:37 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  },
  "C056": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
   "rota": "plataforma",
   "produto": "Philips Walita Fritadeira Airfryer Série 2000 6,2L, Painel Touch, 110V",
   "tema": "Reel de vídeo pronto criado pelo painel (sem o Claude)",
-  "link_vitrine": "https://link.amazon/B0cWLiAfX"
+  "link_vitrine": "https://link.amazon/B0cWLiAfX",
+  "publicado_em": "2026-12-26T11:42-03:00",
+  "media_id": "18184916416443338",
+  "permalink": "https://www.instagram.com/reel/Dhal3UsItnM/",
+  "obs": "publicado em 26/12/2026 11:42 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  }
 }
