@@ -824,13 +824,17 @@
   "obs": "publicado em 26/12/2026 11:42 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  },
  "C057": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
   "rota": "plataforma",
   "produto": "Echo Dot (geração mais recente), Cor Preta",
   "tema": "Reel de vídeo pronto criado pelo painel (sem o Claude)",
-  "link_vitrine": "https://link.amazon/B02P03i8s"
+  "link_vitrine": "https://link.amazon/B02P03i8s",
+  "publicado_em": "2026-12-27T14:17-03:00",
+  "media_id": "18111654995545832",
+  "permalink": "https://www.instagram.com/reel/DhdceUchFB6/",
+  "obs": "publicado em 27/12/2026 14:17 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  }
 }
