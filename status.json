@@ -850,5 +850,14 @@
   "media_id": "18113323295195210",
   "permalink": "https://www.instagram.com/reel/DhfUn5-gii2/",
   "obs": "publicado em 28/12/2026 07:47 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
+ },
+ "C059": {
+  "status": "aguardando_voz",
+  "tipo": "reel",
+  "programa": "shopee",
+  "ia": true,
+  "rota": "plataforma",
+  "produto": "Teclado Mecânico Knup compacto 63 teclas (29/12)",
+  "tema": "Reel de vídeo pronto criado pelo painel (sem o Claude)"
  }
 }
