@@ -836,5 +836,15 @@
   "media_id": "18111654995545832",
   "permalink": "https://www.instagram.com/reel/DhdceUchFB6/",
   "obs": "publicado em 27/12/2026 14:17 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
+ },
+ "C058": {
+  "status": "aguardando_voz",
+  "tipo": "reel",
+  "programa": "amazon",
+  "ia": true,
+  "rota": "plataforma",
+  "produto": "Amazon Kindle 16 GB (modelo mais recente)",
+  "tema": "Reel de vídeo pronto criado pelo painel (sem o Claude)",
+  "link_vitrine": "https://link.amazon/B0bcvFPPA"
  }
 }
