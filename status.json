@@ -866,13 +866,17 @@
   "obs": "publicado em 29/12/2026 14:45 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  },
  "C060": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
   "rota": "plataforma",
   "produto": "TP-Link Tapo C200 câmera interna Wi-Fi 360°",
   "tema": "Reel de vídeo pronto criado pelo painel (sem o Claude)",
-  "link_vitrine": "https://link.amazon/B0imR9K1G"
+  "link_vitrine": "https://link.amazon/B0imR9K1G",
+  "publicado_em": "2026-12-30T16:00-03:00",
+  "media_id": "18509813908106374",
+  "permalink": "https://www.instagram.com/reel/DhlWmV-goMc/",
+  "obs": "publicado em 30/12/2026 16:00 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  }
 }
