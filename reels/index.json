@@ -285,5 +285,12 @@
   "titulo": "TP-Link Tapo C200 câmera interna Wi-Fi 360°",
   "pasta": "reels/R044-C060-tp-link-tapo-c200-camera-interna",
   "data": "2026-12-30"
+ },
+ {
+  "codigo": "C062",
+  "reel": "R045",
+  "titulo": "Impressora Multifuncional HP Smart Tank 584",
+  "pasta": "reels/R045-C062-impressora-multifuncional-hp-sma",
+  "data": "2026-12-30"
  }
 ]
