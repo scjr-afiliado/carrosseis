@@ -278,5 +278,12 @@
   "titulo": "Teclado Mecânico Knup compacto 63 teclas (29/12)",
   "pasta": "reels/R043-C059-teclado-mecanico-knup-compacto-6",
   "data": "2026-12-28"
+ },
+ {
+  "codigo": "C060",
+  "reel": "R044",
+  "titulo": "TP-Link Tapo C200 câmera interna Wi-Fi 360°",
+  "pasta": "reels/R044-C060-tp-link-tapo-c200-camera-interna",
+  "data": "2026-12-30"
  }
 ]
