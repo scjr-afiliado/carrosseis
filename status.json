@@ -880,13 +880,17 @@
   "obs": "publicado em 30/12/2026 16:00 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  },
  "C062": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
   "rota": "plataforma",
   "produto": "Impressora Multifuncional HP Smart Tank 584",
   "tema": "Reel de vídeo pronto criado pelo painel (sem o Claude)",
-  "link_vitrine": "https://link.amazon/B0blTKopS"
+  "link_vitrine": "https://link.amazon/B0blTKopS",
+  "publicado_em": "2027-01-01T17:00-03:00",
+  "media_id": "17974342905241684",
+  "permalink": "https://www.instagram.com/reel/DhqnDowMsRK/",
+  "obs": "publicado em 01/01/2027 17:00 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  }
 }
