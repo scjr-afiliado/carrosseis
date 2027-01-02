@@ -894,13 +894,17 @@
   "obs": "publicado em 01/01/2027 17:00 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  },
  "C063": {
-  "status": "aguardando_voz",
+  "status": "publicado",
   "tipo": "reel",
   "programa": "amazon",
   "ia": true,
   "rota": "plataforma",
   "produto": "Notebook Dell Inspiron I15-I1300-A60P 15.6\" Full HD 13ª",
   "tema": "Reel de vídeo pronto criado pelo painel (sem o Claude)",
-  "link_vitrine": "https://link.amazon/B0d6qhPeg"
+  "link_vitrine": "https://link.amazon/B0d6qhPeg",
+  "publicado_em": "2027-01-02T18:01-03:00",
+  "media_id": "17922893856329201",
+  "permalink": "https://www.instagram.com/reel/DhtSt3kPto5/",
+  "obs": "publicado em 02/01/2027 18:01 pela Action painel-dados (a partir do registro pub: do Worker) (API oficial); QUERO ativo. Status gravado pela própria Action (fechar_status.py)."
  }
 }
